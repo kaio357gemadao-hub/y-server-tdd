@@ -1,0 +1,26 @@
+info:
+  name: Update
+  type: http
+  seq: 4
+
+http:
+  method: PATCH
+  url: "{{base_url}}/me"
+  body:
+    type: json
+    data: |-
+      {
+          "name": "Luan Farias 2",
+          "username": "lunsmat",
+          "email": "luan.farias@ifpa.edu.br"
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI4MmMxMjhmNi01NTY3LTQ4NjQtYTYxYy02YmVjYmYyZTQ1MzMiLCJpYXQiOjE3OTYzMDk5NTIsImV4cCI6MTc5NjkxNDc1Mn0.CF9sRXS26sniIqa-0Fz6wRGTUUvn6TrSKqlzQTw_FqU
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

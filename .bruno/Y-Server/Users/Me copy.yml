@@ -1,0 +1,20 @@
+info:
+  name: Me copy
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: "{{base_url}}/me"
+  body:
+    type: file
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIxZGFmZDE4My01NzVjLTRlZjMtYWJkMy02YjE3ODM3YTY2ZTAiLCJpYXQiOjE3OTU2MTA1NDksImV4cCI6MTc5NjIxNTM0OX0.FWtiUEcka9AJSa9piZuYYXvHIFGeaBHbzEJSyRjYW-k
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
